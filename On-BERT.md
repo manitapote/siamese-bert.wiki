@@ -1,0 +1,17 @@
+**Bidirectional Encoder Representations from Transformers**
+
+#### BERT Family 
+[Source](https://www.deepset.ai/blog/the-definitive-guide-to-bertmodels)
+
+**RoBERTa**: Improved version of BERT with dynamic MLM (Masked Language Modeling). <br />
+**PolyglottalBERT**: Multilingual BERTs. <br />
+**BioBERT**: Model retrained on a biomedical corpus. <br />
+**SciBERT**: A model trained on over one million published articles. <br />
+**BERTweet**: a RoBERT model trained on 850 million tweets. <br />
+**FinBERT**: Model trained on financial domain. <br /><br />
+
+**BERT model distillation:**
+Current research in BERT is using large, performant models to direct the training of smaller and more efficient models. <br />
+The smaller, distilled model learns to imitate most of the larger model's learning knowledge, which the smaller models would not have the bandwidth to acquire during their own training.
+
+
