@@ -14,4 +14,5 @@
 Current research in BERT is using large, performant models to direct the training of smaller and more efficient models. <br />
 The smaller, distilled model learns to imitate most of the larger model's learning knowledge, which the smaller models would not have the bandwidth to acquire during their own training.
 
+#### Inner working of BERT 
 
