@@ -57,4 +57,14 @@ Input length: Up to 512 tokens <br />
 - NER: Use token level outputs.
 
 
- 
+#### Mathematics
+1) LayerNorm (before attention):
+$X_{norm1} = LayerNorm(X)$
+$\text{LayerNorm}(x) = \frac{x - \mu}{\sqrt{\sigma^2 + \epsilon}} \cdot \gamma + \beta$ <br />
+Definitions: <br />
+$x \epsilon R^d$
+$\mu = \frac{1}{d} \sum_{i=1}^{d} x_i \quad \text{(mean of the input)}$ <br />
+$\sigma^2 = \frac{1}{d} \sum_{i=1}^{d} (x_i - \mu)^2
+$<br />
+$\(\gamma, \beta \in \mathbb{R}^d\)$ are trainable parameters.
+
