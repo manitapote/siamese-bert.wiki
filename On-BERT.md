@@ -29,4 +29,32 @@ Self-attention heads: 12 <br />
 Parameters: ~110 M <br />
 Input length: Up to 512 tokens <br />
 
-#### E
+#### Each Transformer Layer Includes:
+- Input
+- LayerNorm
+- Multi-Head Self-Attention (12 heads in base)
+- Add and Norm
+- Feed Forward Network (FFN)
+- Add and Norm
+- Output
+
+#### Special Tokens
+- [CLS]: Added at the beginning. Its output embedding is often used for classification.
+- [SEP]: Separates segments (used in sentence-pair tasks)
+
+#### Pretraining Objectives
+1) Masked Language Modeling (MLM)
+- Randomly masks 15% of tokens and predicts them.
+- Enables bidirectional context learning.
+
+2) Next Sentence Prediction (NSP)
+- Trains the models to understand sentence relationships (50% of the time the second sentence is next, 50% is random).
+
+
+#### Fine-tuning
+- Classification: Use [CLS] embedding
+- QA: Use start/end token scores over sequence.
+- NER: Use token level outputs.
+
+
+ 
