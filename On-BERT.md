@@ -17,3 +17,9 @@ The smaller, distilled model learns to imitate most of the larger model's learni
 #### Inner working of BERT 
 [Source](https://gmihaila.medium.com/%EF%B8%8F-bert-inner-workings-1c3054cd1591)
 
+InputEmbedding = TokenEmbedding + SegmentEmbedding + PositionEmbedding <br /><br />
+TokenEmbedding: WordPiece embeddings<br />
+SegmentEmbedding: To distinguish sentence A from sentence B (used in Next Sentence Prediction)<br />
+PositionEmbedding: To encode token position, since transformers have no recurrence.<br /><br />
+
+#### Components
