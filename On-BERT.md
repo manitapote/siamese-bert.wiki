@@ -23,3 +23,10 @@ SegmentEmbedding: To distinguish sentence A from sentence B (used in Next Senten
 PositionEmbedding: To encode token position, since transformers have no recurrence.<br /><br />
 
 #### Components
+Layers: 12 <br />
+Hidden size: 768 <br />
+Self-attention heads: 12 <br />
+Parameters: ~110 M <br />
+Input length: Up to 512 tokens <br />
+
+#### E
